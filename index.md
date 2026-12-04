@@ -37,6 +37,7 @@ No root required, no ads, no tracking, no nonsense.
 
 - {% include supported.html %} USB flash drives
 - {% include supported.html %} USB SD card adapters
+- {% include supported.html %} Raspberry Pi Pico and other RP2040/RP2350 boards, in BOOTSEL mode
 - {% include partially-supported.html %} USB hard drives / SSDs (some might work)
 - {% include partially-supported.html %} USB docks and hubs (they might have power issues)
 - {% include unsupported.html %} Internal SD card slot
@@ -48,6 +49,7 @@ No root required, no ads, no tracking, no nonsense.
 - {% include supported.html %} Modern GNU/Linux operating system images, including Arch Linux, Ubuntu, Debian, Fedora, pop!\_OS,
   Linux Mint, FreeBSD, BlissOS and many more
 - {% include supported.html %} Raspberry PI SD card images (but you must unzip them first!)
+- {% include supported.html %} UF2 firmware for RP2040/RP2350 boards, such as MicroPython
 - {% include unsupported.html %} Apple DMG disk images
 - {% include unsupported.html %} Official Microsoft Windows ISOs from microsoft.com
 - {% include partially-supported.html %} Community-built Windows images, made for EtchDroid (be careful: they may contain viruses!)

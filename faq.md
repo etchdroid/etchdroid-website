@@ -41,6 +41,20 @@ Only USB devices can ever be supported.
 Other apps might be able to get around this limitation by using root access;
 EtchDroid does not require root and will never do so.
 
+### How do I flash a Raspberry Pi Pico?
+
+EtchDroid 2.3 and later can flash UF2 firmware to boards with an RP2040 or
+RP2350 chip, like the Raspberry Pi Pico and Pico 2:
+
+1. Hold the board's BOOTSEL button while you plug it in, then let go.
+2. Open the `.uf2` file in EtchDroid and pick the board, which shows up as
+   "Raspberry Pi RP2 Boot" or "Raspberry Pi RP2350 Boot".
+3. Tap "Flash firmware". The board restarts with the new firmware after a few
+   seconds.
+
+Make sure the file is for your chip: a board ignores firmware made for the other
+one, and EtchDroid tells you when it didn't restart.
+
 ### My issue is not listed here
 
 You can <a href="{{ site.github }}/discussions" target="_blank" rel="noopener">ask the community on GitHub</a>.
