@@ -64,7 +64,7 @@ EtchDroid saved your day, please consider donating.
 
 - Become a patron on <a href="https://www.patreon.com/depau" target="_blank" rel="noopener">Patreon</a>
 - Become a sponsor on <a href="https://github.com/sponsors/depau" target="_blank" rel="noopener">GitHub Sponsors</a>
-- More options in the <a href="{{ site.baseurl }}/donate/">donations page</a>
+- More options in the <a href="https://depau.eu/donate/">donations page</a>
 
 </div>
 
